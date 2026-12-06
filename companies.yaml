@@ -1,0 +1,32 @@
+# Target Job Boards
+
+companies:
+# --- Startups & Practical-Interview Companies ---
+# (Selected for having practical, project-based interviews and being more open to non-Tier 1 backgrounds)
+- {ats: ashby, slug: certa, name: Certa}
+- {ats: ashby, slug: aistudio, name: AiStudio}
+- {ats: lever, slug: getwingapp, name: Wing Assistant}
+- {ats: lever, slug: drivetrain, name: Drivetrain}
+
+# --- Scale-ups & FinTech (Medium / Practical Focus) ---
+# (Solid medium-tier engineering bars, highly open to Tier-3 with good projects)
+- {ats: lever, slug: mindtickle, name: Mindtickle}
+- {ats: greenhouse, slug: groww, name: Groww}
+- {ats: lever, slug: fi, name: Fi}
+
+# --- High-Bar / Tier-Agnostic Companies (Hard / Very Hard) ---
+# (Companies known for extremely hard algorithms/system design rounds but hire on raw skill from any college tier)
+- {ats: lever, slug: zeta, name: Zeta}
+- {ats: greenhouse, slug: rubrik, name: Rubrik}
+- {ats: lever, slug: meesho, name: Meesho}
+
+# --- Global / Remote-First Tech Giants ---
+# (Foreign companies that hire globally on merit, value open-source/projects, and ignore college tiers)
+- {ats: greenhouse, slug: gitlab, name: GitLab}
+- {ats: greenhouse, slug: cloudflare, name: Cloudflare}
+- {ats: greenhouse, slug: databricks, name: Databricks}
+- {ats: greenhouse, slug: twilio, name: Twilio}
+- {ats: greenhouse, slug: elastic, name: Elastic}
+- {ats: greenhouse, slug: discord, name: Discord}
+- {ats: ashby, slug: vercel, name: Vercel}
+- {ats: ashby, slug: supabase, name: Supabase}
